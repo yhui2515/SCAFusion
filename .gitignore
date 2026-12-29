@@ -1,0 +1,16 @@
+results/
+__pycache__/
+test_metric/
+
+*.log
+*.pth
+*.bin
+*.pt
+*.sh
+*.jpg
+*.png
+*.zip
+
+dataset
+
+inspect_gates.py
